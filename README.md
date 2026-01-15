@@ -1,4 +1,4 @@
-# new_working_project
+# Recipe to Create New Working Project Environment
 
 1. Create a new project folder (or clone an existing repo) and open in VS Code
 2. Open a terminal and confirm you are in the project root directory
